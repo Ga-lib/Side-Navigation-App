@@ -33,7 +33,7 @@ A new Flutter project.
 
 
 ## ⚙️ How to Run Locally (In terminal)
-1. flutter clean
+1. flutter create .   (adds the platform folders)
 2. flutter pub get
 3. flutter run
 
